@@ -58,11 +58,11 @@ En sesiones de dos horas, el segundo bloque se dedica a producción autónoma, r
 
 ### UD04 · Bases de datos
 
-**Explicaciones:** dato/información, entidad, atributo, registro, clave primaria/foránea, relación 1:N, integridad, consulta, formulario, informe, privacidad y copia.
+**Ruta desarrollada:** [teoría, actividades y proyecto](../unidades/ud4.md). 28 horas: modelo 6, construcción 8, consultas 6, interfaz 6 y aceptación 2. Cinco vídeos con observación y repetición, datos ficticios comunes y cinco preguntas verificables.
 
-**Demostración doble:** construir `Clientes` e `Incidencias` en LibreOffice Base y Microsoft Access. Crear relación, impedir un cliente inexistente, consultar incidencias abiertas y generar un formulario. Si Access no está disponible, el profesor muestra la segunda ruta con capturas comentadas.
+**Demostración:** dos avisos del mismo cliente, tabla en diseño, relación con integridad, consulta con asistente, lista que guarda id, informe desde consulta y macro breve de guía. Base como referencia escrita, con equivalencias de Access; confirmar suite y dependencias del aula. Presentar la otra ruta mediante muestra breve o capturas disponibles, sin duplicar toda la clase.
 
-**Práctica guiada:** detectar por qué una tabla única con nombre de cliente repetido genera inconsistencias.
+**Evidencia de salida:** base reabierta con pruebas, consultas comprobadas y usuario externo que completa las tareas con el manual. Comparar individualmente antes de integrar PROY-4; la integración, el control y la defensa están incluidos en las 28 horas. La ejecución en la aplicación y reproducción audiovisual se ensayan antes de clase.
 
 ### UD05 · Imagen digital e impresión 3D
 

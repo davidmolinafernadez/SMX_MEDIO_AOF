@@ -1,59 +1,35 @@
 # UD04 · Bases de datos — Gestionamos clientes y servicios
 
-**Duración:** 28 horas. **RA:** RA4.
+**28 horas · RA4 · Cinco actividades individuales y un proyecto de empresa por pareja.**
 
-## Encargo y producto
+La empresa de PROY-3 ya calcula presupuestos. Ahora necesita datos relacionados para saber quién solicita un servicio, quién lo atiende y qué trabajo sigue pendiente. Construiremos una base que otra persona pueda utilizar y recuperar con un manual breve.
 
-Un cliente tiene contactos, servicios e incidencias duplicados y dispersos. Se entrega una base operativa con tablas, relaciones, consultas, formularios, informes, diagrama y manual breve.
+## Ruta de teoría reforzada
 
-## Teoría/talleres
+1. [Modelo relacional](ud04-teoria-0.md): vocabulario, repetición, claves y relaciones, con vídeo y taller de dos avisos.
+2. [Construcción e importación](ud04-teoria-construccion.md): tipos, CSV, integridad y mantenimiento, con vídeo y pruebas de rechazo.
+3. [Consultas](ud04-teoria-1.md): preguntas, criterios, uniones y agrupación, con vídeo, predicción y comprobación manual.
+4. [Formularios, informes y macro](ud04-teoria-2.md): interfaz enlazada, asistentes, PDF y automatización, con dos vídeos y pruebas.
+5. [Revisión y aceptación](ud04-teoria-revision.md): copias recuperadas, privacidad y prueba de usuario.
 
-**Ruta guiada:** [0. Modelo, tablas y relaciones](ud04-teoria-0.md) → [1. Consultas y preguntas de negocio](ud04-teoria-1.md) → [2. Formularios, informes y seguridad](ud04-teoria-2.md).
+Los vídeos se trabajan con pausas y tareas concretas dentro del tiempo previsto. No es necesario verlos todos completos ni descargar sus archivos de ejemplo.
 
-Dato/información; entidad, atributo y registro; claves; normalización básica; relaciones 1:N; integridad; operaciones de alta/modificación/baja; asistentes de consultas, formularios e informes; búsqueda, filtrado, macros, exportación, copias y privacidad.
+## Actividades y horas
 
-## Actividades
-
-- **A1 · Del caos al modelo (6 h):** limpiar una muestra y diseñar clientes-servicios-técnicos-incidencias.
-- **A2 · Construimos la base (8 h):** tablas, claves, relaciones, restricciones e importación.
-- **A3 · Preguntas de negocio (6 h):** consultas de pendientes, carga por técnico, clientes activos y totales.
-- **A4 · Interfaz para el cliente (6 h):** formulario con validación, informe de dirección y macro de apertura o automatización segura.
-- **A5 · Prueba de aceptación (2 h):** otro equipo ejecuta cinco tareas sin ayuda.
-
-## Evaluación
-
-Modelo/relaciones 25%; integridad y carga 20%; consultas 25%; formularios/informes 20%; documentación y privacidad 10%.
-
-**Hito A/B:** dataset ficticio y cinco preguntas de negocio comunes.
-
-## Secuencia de aprendizaje
-
-| Tramo | Horas | Resultado |
+| Actividad | Horas | Producto individual |
 | --- | ---: | --- |
-| Del problema al modelo | 6 | Diagrama de entidades, atributos, claves y relaciones. |
-| Construcción segura | 8 | Tablas relacionadas, restricciones e importación validada. |
-| Consultas que deciden | 6 | Preguntas traducidas a filtros, cálculos, agrupaciones y parámetros. |
-| Interfaz y comunicación | 6 | Formularios comprensibles e informes orientados a una audiencia. |
-| Prueba de aceptación | 2 | Cinco tareas ejecutadas por una persona que no construyó la base. |
+| [ACT-4.1 · Del caos al modelo](ud04-actividad-1.md) | 6 | Limpieza, diagrama y diccionario |
+| [ACT-4.2 · Construimos la base](ud04-actividad-2.md) | 8 | Tablas, carga e integridad comprobadas |
+| [ACT-4.3 · Preguntas de negocio](ud04-actividad-3.md) | 6 | Cinco consultas y búsqueda/filtro |
+| [ACT-4.4 · Interfaz para el cliente](ud04-actividad-4.md) | 6 | Formulario, informe, macro y manual |
+| [ACT-4.5 · Aceptación y cierre](ud04-actividad-5.md) | 2 | Prueba cruzada y evidencia individual |
 
-### Ideas que hay que comprender
+## Proyecto y evaluación
 
-Una hoja de cálculo organiza celdas; una base de datos representa hechos relacionados y aplica reglas. Separar clientes, servicios, técnicos e incidencias evita repetir datos y permite actualizar una dirección una sola vez. La clave primaria identifica; la foránea conecta; la integridad impide relaciones imposibles.
+[PROY-4 · Base de empresa](proy-4.md): comparar los trabajos individuales, integrar una base común, migrar servicios de PROY-3 y actualizar `EMPRESA_EquipoXX` a v4. El proyecto, control y defensa están incluidos en las 28 horas. No reemplaza las actividades individuales.
 
-Antes de crear una consulta se escribe la pregunta en lenguaje natural: «¿qué incidencias abiertas superan el tiempo acordado?». Después se identifican campos, tablas, criterio, orden y cálculo. El informe final muestra solo lo necesario para decidir y excluye datos personales sin finalidad.
+[Datos comunes y descargas](ud04-datos.md) · [Rúbrica, pruebas y control](ud04-evaluacion.md).
 
-## Recursos de apoyo
+Rúbrica técnica: modelo 25 %, integridad/carga 20 %, consultas 25 %, interfaz/informe/macro 20 %, documentación/privacidad 10 %. Este reparto interno no sustituye el general de proyectos 50 %, prácticas 20 %, controles 20 % y portafolio/defensa/seguimiento 10 %.
 
-- [Ayuda oficial de LibreOffice Base](https://help.libreoffice.org/latest/es/text/sdatabase/main.html)
-- [Relaciones entre tablas](https://help.libreoffice.org/latest/es/text/sdatabase/05020000.html)
-- [Consultas en bases de datos](https://help.libreoffice.org/latest/es/text/sdatabase/02010100.html)
-- [Vídeo actual: consultas en LibreOffice Base](https://mediateca.educa.madrid.org/video/s528b4ph6jsfeza2)
-
-### Uso del PDF anterior
-
-**«Bases de dades» (IOC, 2019)** es aprovechable en modelo relacional, tablas, claves, relaciones, consultas, formularios, informes e integración. Las capturas y asistentes pueden diferir de la versión actual; por eso se asignarán páginas concretas como lectura y el procedimiento se demostrará de nuevo en Base y Access.
-
-[Abrir prácticas, pruebas y rúbrica de UD04](ud4-practicas.md){ .md-button .md-button--primary }
-
-!!! example "Explicación y demostración"
-    El profesorado parte de una tabla repetida, obtiene el modelo relacionado y construye una consulta/formulario en Base y Access. Se evalúa el diseño, no la marca. [Comparar con NexoByte UD04](../ejemplo/ud04.md).
+Los dos grupos comparten enunciados, datos y fecha objetivo que indique el profesor. Todos los datos son ficticios; febrero de 2027 es el escenario, no una fecha de entrega. Se propone Base con equivalencias de Access, pendiente de confirmar el entorno del aula.

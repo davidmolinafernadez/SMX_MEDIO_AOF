@@ -1,0 +1,9 @@
+﻿id_incidencia;fecha;descripcion;estado;id_cliente;id_servicio;id_tecnico
+101;2027-02-10;Instalar suite en puesto nuevo;Abierta;1;1;1
+102;2027-02-11;Configurar buzón de soporte;En curso;2;2;2
+103;2027-02-12;Formación de estilos;Cerrada;1;3;1
+104;2027-02-13;Preparar copia de documentos;Abierta;3;4;2
+105;2027-02-14;Instalación en portátil;Cerrada;2;1;3
+106;2027-02-15;Configurar correo compartido;Abierta;4;2;1
+107;2027-02-09;Formación de tablas;En curso;3;3;2
+108;2027-02-12;Revisar tarea de copia;Abierta;1;4;1

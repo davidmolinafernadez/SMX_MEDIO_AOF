@@ -128,8 +128,17 @@ nav:
   - UD04 · Bases de datos — Gestionamos clientes:
       - Contexto y contenidos: unidades/ud4.md
       - 0. Modelo, tablas y relaciones: unidades/ud04-teoria-0.md
+      - Construcción e importación: unidades/ud04-teoria-construccion.md
       - 1. Consultas y preguntas de negocio: unidades/ud04-teoria-1.md
       - 2. Formularios, informes y seguridad: unidades/ud04-teoria-2.md
+      - Revisión y copias: unidades/ud04-teoria-revision.md
+      - Datos comunes y CSV: unidades/ud04-datos.md
+      - ACT-4.1 · Modelo: unidades/ud04-actividad-1.md
+      - ACT-4.2 · Base: unidades/ud04-actividad-2.md
+      - ACT-4.3 · Consultas: unidades/ud04-actividad-3.md
+      - ACT-4.4 · Interfaz: unidades/ud04-actividad-4.md
+      - ACT-4.5 · Aceptación: unidades/ud04-actividad-5.md
+      - Rúbrica y control: unidades/ud04-evaluacion.md
       - Prácticas y evaluación: unidades/ud4-practicas.md
       - PROY-4 · Entrega en pareja: unidades/proy-4.md
   - UD05 · Imagen digital — Diseñamos la marca:
