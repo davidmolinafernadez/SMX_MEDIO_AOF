@@ -1,0 +1,7 @@
+﻿id_incidencia;fecha;descripcion;estado;id_cliente;id_servicio;id_tecnico
+101;2027-02-10;Instalar suite en puesto nuevo;Abierta;1;1;1
+101;2027-02-10;Instalar suite en puesto nuevo;Abierta;1;1;1
+102;2027-02-11;Configurar buzón de soporte; en curso ;2;2;2
+109;2027-02-13;Consulta pendiente de cliente;Abierta;999;1;1
+110;2027-02-30;Revisar fecha original;Abierta;1;1;1
+111;2027-02-14;Revisar clasificación;Urgente;2;2;2
