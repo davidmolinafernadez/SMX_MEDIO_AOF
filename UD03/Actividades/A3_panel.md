@@ -39,6 +39,20 @@ Libro actualizado y PDF del panel. Nombre: ACT-3.3_Apellido_Nombre. Incluye una 
 
 Utiliza ODS en Calc, XLSX en Excel sin macros y XLSM para la copia con macros de Excel. No entregues solo capturas.
 
+## Rúbrica individual · 10 puntos
+
+| Criterio | Puntos | Qué se comprueba |
+| --- | ---: | --- |
+| Datos | 1 | Registra los doce movimientos de seis meses con importes numéricos y tipos consistentes. |
+| Indicadores | 2 | Calcula ingresos y gastos con SUMAR.SI y obtiene el saldo por diferencia. |
+| Tabla dinámica | 2 | Agrupa por mes y tipo y suma los importes. |
+| Gráfico y panel | 2 | Compara ingresos y gastos por mes sin el total general e integra el gráfico, el resumen y los indicadores con referencias. |
+| Interpretación | 1 | Escribe dos conclusiones con cifras e indica que el saldo es un modelo simplificado. |
+| Actualización | 1 | Cambia un importe, actualiza el resumen, comprueba el gráfico y restaura el valor. |
+| PDF | 1 | Entrega el panel de seis meses legible, con título, periodo, unidades y leyenda. |
+
+En cada criterio, aplica el 100 % si está completo y comprobado, el 75 % si funciona con un error menor, el 50 % si es parcial o tiene un error relevante, el 25 % si hay un intento con escasa funcionalidad y el 0 % si falta evidencia. En la devolución se indica la puntuación y el fallo concreto de cada criterio afectado. Un mismo fallo se descuenta una sola vez.
+
 ## Organización del tiempo
 
 Cinco tramos de 2 h: datos; totales condicionados; tabla dinámica guiada; gráfico y panel; prueba, interpretación y PDF.
@@ -49,4 +63,4 @@ Apoyo: empezar con dos meses y usar el asistente con el profesor. Ampliación op
 
 ## Antes de entregar
 
-Abre de nuevo el archivo, cambia una entrada y verifica el resultado. El nombre de empresa debe coincidir con UD02. Consulta la rúbrica común; las ampliaciones no sustituyen los requisitos básicos.
+Abre de nuevo el archivo, cambia una entrada y verifica el resultado. El nombre de empresa debe coincidir con UD02. Usa la rúbrica individual de esta actividad para revisar qué evidencias has incluido.

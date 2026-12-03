@@ -103,6 +103,20 @@ Para PROY-3, cread la copia con macro **a partir del libro común final** y repe
 
 Utiliza ODS en Calc, XLSX en Excel sin macros y XLSM para la copia con macros de Excel. No entregues solo capturas.
 
+## Rúbrica individual · 10 puntos
+
+| Criterio | Puntos | Qué se comprueba |
+| --- | ---: | --- |
+| Pruebas y corrección | 2,5 | Registra los resultados esperados y observados, corrige al menos un fallo y repite la prueba. |
+| Protección | 2 | Comprueba que se pueden editar las entradas y que las fórmulas quedan protegidas. |
+| Macro y comprobación | 3 | Guarda la macro en la copia editable, registra los resultados en ambos rangos y tras reabrir, y aporta las capturas. Documenta cualquier bloqueo de ejecución. |
+| Código e imagen | 1 | Introduce un código e incorpora una imagen propia indicando cómo se capturó. Prueba el lector si está disponible. |
+| Instrucciones y entrega | 1,5 | Describe aplicación, entradas, actualización, impresión y limitaciones. Entrega el libro individual revisado y la copia de prueba. |
+
+En cada criterio, aplica el 100 % si está completo y comprobado, el 75 % si funciona con un error menor, el 50 % si es parcial o tiene un error relevante, el 25 % si hay un intento con escasa funcionalidad y el 0 % si falta evidencia. En la devolución se indica la puntuación y el fallo concreto de cada criterio afectado. Un mismo fallo se descuenta una sola vez.
+
+El control práctico y PROY-3 se puntúan con sus propios instrumentos.
+
 ## Organización del tiempo
 
 2 h de auditoría y demostración de automatización; 2 h de control individual (40 min) e integración; 2 h de cierre, pruebas y defensas breves. Organizar las defensas durante el trabajo autónomo.
@@ -113,4 +127,4 @@ Apoyo: lista de comprobación y macro realizada paso a paso. La ampliación es m
 
 ## Antes de entregar
 
-Abre de nuevo el archivo, cambia una entrada y verifica el resultado. El nombre de empresa debe coincidir con UD02. Consulta la rúbrica común; las ampliaciones no sustituyen los requisitos básicos.
+Abre de nuevo el archivo, cambia una entrada y verifica el resultado. El nombre de empresa debe coincidir con UD02. Usa la rúbrica individual de esta actividad para revisar qué evidencias has incluido.

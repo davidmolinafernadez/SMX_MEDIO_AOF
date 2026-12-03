@@ -39,6 +39,20 @@ Libro actualizado, CSV de intercambio y registro de pruebas. Nombre: ACT-3.2_Ape
 
 Utiliza ODS en Calc, XLSX en Excel sin macros y XLSM para la copia con macros de Excel. No entregues solo capturas.
 
+## Rúbrica individual · 10 puntos
+
+| Criterio | Puntos | Qué se comprueba |
+| --- | ---: | --- |
+| Datos y ordenación | 1 | Incluye los seis productos y conserva sus datos al ordenar. |
+| Stock, valor y aviso | 2 | Calcula stock y valor. Avisa de reposición cuando el stock está por debajo del mínimo o coincide con él. |
+| Validación y alerta visual | 1,5 | Valida cantidades y categorías. Aplica formato condicional y conserva el aviso escrito. |
+| Filtro y resumen | 1,5 | Filtra las reposiciones, vuelve a mostrar todos los productos y calcula el valor total y el número de avisos. |
+| Búsqueda exacta | 1,5 | Busca el precio por código y prueba un código válido y otro inexistente. |
+| CSV y entrega | 1 | Entrega el editable y un CSV reabierto y comprobado. |
+| Registro de revisión | 1,5 | Añade fecha y etiqueta de código y producto. Documenta los tres casos del límite de stock. |
+
+En cada criterio, aplica el 100 % si está completo y comprobado, el 75 % si funciona con un error menor, el 50 % si es parcial o tiene un error relevante, el 25 % si hay un intento con escasa funcionalidad y el 0 % si falta evidencia. En la devolución se indica la puntuación y el fallo concreto de cada criterio afectado. Un mismo fallo se descuenta una sola vez.
+
 ## Organización del tiempo
 
 Cinco tramos de 2 h: tabla y fórmulas; funciones y alertas; validación y filtros; búsqueda e intercambio; pruebas y revisión.
@@ -49,6 +63,6 @@ Apoyo: resolver primero dos productos junto al profesor. Ampliación opcional: c
 
 ## Antes de entregar
 
-Abre de nuevo el archivo, cambia una entrada y verifica el resultado. El nombre de empresa debe coincidir con UD02. Consulta la rúbrica común; las ampliaciones no sustituyen los requisitos básicos.
+Abre de nuevo el archivo, cambia una entrada y verifica el resultado. El nombre de empresa debe coincidir con UD02. Usa la rúbrica individual de esta actividad para revisar qué evidencias has incluido.
 
 [Datos comunes](ud03-datos.md) · [Rúbrica](ud03-evaluacion.md) · [Volver a UD03](ud3.md).
